@@ -4,19 +4,24 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Password Strength Meter</title>
+
         <link
             href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
             rel="stylesheet"
         />
+
         <link rel="stylesheet" href="style.css" />
         <script src="script.js" defer></script>
     </head>
+
     <body>
         <div class="container">
             <div class="card">
                 <h2>Create Account</h2>
                 <p class="subtitle">Join us today</p>
+
                 <form id="signupForm">
+                    <!-- Name row -->
                     <div class="row">
                         <div class="input-group">
                             <label for="firstName">First Name</label>
@@ -26,6 +31,7 @@
                                 placeholder="John"
                             />
                         </div>
+
                         <div class="input-group">
                             <label for="lastName">Last Name</label>
                             <input
@@ -34,8 +40,9 @@
                                 placeholder="Doe"
                             />
                         </div>
-                        <div class="input-group"></div>
                     </div>
+
+                    <!-- Email -->
                     <div class="input-group">
                         <label for="email">Email</label>
                         <input
@@ -44,8 +51,11 @@
                             placeholder="john@gmail.com"
                         />
                     </div>
+
+                    <!-- Password -->
                     <div class="input-group">
                         <label for="password">Password</label>
+
                         <div class="password-wrapper">
                             <input
                                 type="password"
@@ -61,13 +71,17 @@
                             </button>
                         </div>
                     </div>
+
+                    <!-- Strength meter -->
                     <div class="strength-meter">
-                        <div class="strength-bar" id="strengthBar">
-                            <p class="strength-text" id="strengthText">
-                                Password strength
-                            </p>
-                        </div>
+                        <div class="strength-bar" id="strengthBar"></div>
                     </div>
+
+                    <p class="strength-text" id="strengthText">
+                        Password strength
+                    </p>
+
+                    <!-- Requirements -->
                     <ul class="requirements">
                         <li id="length">8+ characters</li>
                         <li id="lowercase">Lowercase</li>
@@ -75,8 +89,13 @@
                         <li id="number">Number</li>
                         <li id="special">Special char</li>
                     </ul>
-                    <button class="submit-btn">Create Account</button>
+
+                    <!-- Submit -->
+                    <button type="submit" class="submit-btn">
+                        Create Account
+                    </button>
                 </form>
+
                 <p class="footer">
                     Already have an account? <a href="#">Sign in</a>
                 </p>
